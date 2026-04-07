@@ -1,0 +1,59 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+בוטיק יסמין מציע מבחר קסום של תכשיטים, בגדים ואקססוריז שיהפכו כל מראה לייחודי. עיצובים מרהיבים במחירים שמפתיעים — הסטייל שלך מתחיל כאן!
+
+### חוויית קנייה
+https://example.com/shopping-experience
+הוסיפי פריטים לסל, שלחי הזמנה עם מספר הטלפון שלך ואנחנו נדאג לכל השאר. חוויית קנייה נוחה של תכשיטים ואקססוריז עם תשלום במזומן בפגישה אישית.
+
+### אודות הבוטיק
+https://example.com/about
+יסמין הוא בוטיק אופנה ייחודי המשלב תכשיטים, בגדים ואקססוריז נבחרים בקפידה. הכירי את הערכים, החזון והאהבה לאופנה שמניעים אותנו בכל קולקציה חדשה.
+
+### צור קשר וביקור
+https://example.com/contact
+רוצה לראות את התכשיטים והאקססוריז מקרוב? צרי קשר עוד היום, קבעי ביקור אישי ותגלי עולם שלם של אופנה ובגדים שמחכה רק לך. נשמח לשמוע ממך!
+
+### Products
+https://example.com/products
+המוצרים שלנו - 🌸Jasmina_יסמין🌸
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - 🌸Jasmina_יסמין🌸
+
+### Category
+https://example.com/category/:slug
+מוצרים - 🌸Jasmina_יסמין🌸
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
